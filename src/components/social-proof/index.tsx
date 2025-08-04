@@ -4,22 +4,16 @@ import Quote from '@/constants/svg/quote.svg';
 
 const socialProofs = [
   {
-    name: `John Doe`,
-    company: `Alphabet Inc.`,
-    image: `/images/social-1.webp`,
-    text: `Commodo Lorem consequat ea consectetur pariatur proident excepteur.
-    Pariatur eiusmod minim minim ipsum tempor aute excepteur minim eu nisi laboris.
-    Duis sunt labore eu eu cupidatat labore commodo id aliquip.`,
+    name: `Mohammad Ghofur`,
+    company: `Warga Kabupaten Banyuwangi`,
+    image: `/images/ghofur.png`,
+    text: `Dulu saya bingung mau lapor jalan rusak ke mana. Setelah ada aplikasi ini, saya cukup foto dan kirim langsung dari HP. Beberapa hari kemudian jalan sudah diperbaiki.`,
   },
   {
-    name: `Jack Doe`,
-    company: `Amazon.com, Inc.`,
-    image: `/images/social-2.webp`,
-    text: `Anim labore ut amet cupidatat pariatur pariatur labore ad est.
-    Fugiat eiusmod dolore aliquip aute duis esse excepteur amet.
-    Sit cupidatat ipsum culpa nisi esse ipsum culpa in consectetur.
-    Enim incididunt do sunt ex do. Proident duis nulla minim sunt irure est
-    magna nostrud Lorem consectetur irure.`,
+    name: `Rusydi Jabir S.Tr.Kom,M.Kom.`,
+    company: `Kepala Bidang Jalan dan Jembatan, Dinas PUPR Prov. Jawa Timur`,
+    image: `/images/jabir.png`,
+    text: `Aplikasi ini sangat membantu kami memetakan prioritas perbaikan jalan berdasarkan laporan masyarakat. Respons cepat, dan laporan masuk langsung ke sistem kami.`,
   },
 ];
 

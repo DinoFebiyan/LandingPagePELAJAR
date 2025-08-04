@@ -6,67 +6,64 @@ const FeatureSection = () => (
     <div className={tw(`max-w-7xl mx-auto p-4 sm:p-6 lg:p-8`)}>
       <div className={tw(`container mx-auto px-6 p-6 bg-white`)}>
         <div className={tw(`mb-16 text-center`)}>
-          <h4 className={tw(`text-base text-indigo-600 font-semibold tracking-wide uppercase`)}>Features</h4>
+          <h4 className={tw(`text-base text-indigo-600 font-semibold tracking-wide uppercase`)}>Fitur</h4>
           <p className={tw(`mt-2 text-5xl lg:text-7xl font-bold tracking-tight text-gray-900`)}>
-            How we change the game
+          Solusi Cerdas untuk Pelaporan Jalan Rusak
           </p>
         </div>
         <div className={tw(`flex flex-wrap my-12`)}>
           <div className={tw(`w-full border-b md:w-1/2 md:border-r lg:w-1/3 p-8`)}>
             <div className={tw(`flex items-center mb-6`)}>
               <Check width={20} height={20} fill="currentColor" className={tw(`h-6 w-6 text-indigo-500`)} />
-              <div className={tw(`ml-4 text-xl`)}>Increase sales</div>
+              <div className={tw(`ml-4 text-xl`)}>Deteksi Otomatis Kerusakan</div>
             </div>
             <p className={tw(`leading-loose text-gray-500`)}>
-              Consectetur pariatur irure exercitation sit amet id consectetur consecteturmagna et Lorem labore qui
-              velit.
+            Sistem mampu mengenali jenis kerusakan jalan secara otomatis menggunakan teknologi YOLOv8.
             </p>
           </div>
           <div className={tw(`w-full border-b md:w-1/2 lg:w-1/3 lg:border-r p-8`)}>
             <div className={tw(`flex items-center mb-6`)}>
               <Check width={20} height={20} fill="currentColor" className={tw(`h-6 w-6 text-indigo-500`)} />
-              <div className={tw(`ml-4 text-xl`)}>Enterprise-ready</div>
+              <div className={tw(`ml-4 text-xl`)}> Pelacakan Lokasi Akurat</div>
             </div>
             <p className={tw(`leading-loose text-gray-500 `)}>
-              Labore duis pariatur est exercitation laboris cupidatat amet cillum. Amet nisi ullamco.
+            Laporan pengguna langsung dikaitkan dengan titik koordinat GPS secara presisi, membantu pihak terkait mengetahui lokasi kerusakan jalan.
             </p>
           </div>
           <div className={tw(`w-full border-b md:w-1/2 md:border-r lg:w-1/3 lg:border-r-0 p-8`)}>
             <div className="flex items-center mb-6">
               <Check width={20} height={20} fill="currentColor" className={tw(`h-6 w-6 text-indigo-500`)} />
-              <div className={tw(`ml-4 text-xl`)}>Unlimited growth</div>
+              <div className={tw(`ml-4 text-xl`)}>SPK untuk Prioritas Perbaikan</div>
             </div>
             <p className={tw(`leading-loose text-gray-500`)}>
-              Elit deserunt nisi esse duis cupidatat proident sit minim mollit officia pariatur incididunt in tempor.
+            Dilengkapi dengan metode ANP-TOPSIS untuk menentukan prioritas penanganan jalan rusak secara objektif.
             </p>
           </div>
           <div className={tw(`w-full border-b md:w-1/2 lg:w-1/3 lg:border-r lg:border-b-0 p-8`)}>
             <div className={tw(`flex items-center mb-6`)}>
               <Check width={20} height={20} fill="currentColor" className={tw(`h-6 w-6 text-indigo-500`)} />
-              <div className={tw(`ml-4 text-xl`)}>Recommended by experts</div>
+              <div className={tw(`ml-4 text-xl`)}> Notifikasi Real-time</div>
             </div>
             <p className={tw(`leading-loose text-gray-500`)}>
-              Velit sit tempor pariatur quis pariatur incididunt culpa dolor voluptate officia incididunt velit dolore.
+            Pengguna akan menerima update otomatis terkait progres laporan mereka hingga perbaikan selesai.
             </p>
           </div>
           <div className={tw(`w-full border-b md:w-1/2 md:border-r md:border-b-0 lg:w-1/3 lg:border-b-0 p-8`)}>
             <div className={tw(`flex items-center mb-6`)}>
               <Check width={20} height={20} fill="currentColor" className={tw(`h-6 w-6 text-indigo-500`)} />
-              <div className={tw(`ml-4 text-xl`)}>Modern platform</div>
+              <div className={tw(`ml-4 text-xl`)}>Terintegrasi dengan Instansi Terkait</div>
             </div>
             <p className={tw(`leading-loose text-gray-500`)}>
-              Laboris elit consectetur sint nisi eu mollit proident sit magna velit adipisicing consequat amet
-              reprehenderit.
+            Bekerja sama dengan dinas PUPR, KOMINFO, dan instansi daerah,  memastikan proses tindak lanjut dan perbaikan berjalan secara efektif dan terkoordinasi.
             </p>
           </div>
           <div className={tw(`w-full md:w-1/2 lg:w-1/3 p-8`)}>
             <div className={tw(`flex items-center mb-6`)}>
               <Check width={20} height={20} fill="currentColor" className={tw(`h-6 w-6 text-indigo-500`)} />
-              <div className={tw(`ml-4 text-xl`)}>Integrations</div>
+              <div className={tw(`ml-4 text-xl`)}>Interaksi Dua Arah</div>
             </div>
             <p className={tw(`leading-loose text-gray-500`)}>
-              Nostrud excepteur incididunt proident sit nulla ipsum sunt nostrud est esse adipisicing irure officia
-              consectetur.
+            Pengguna dapat memberikan tanggapan atau umpan balik setelah perbaikan dilakukan untuk meningkatkan kualitas layanan.
             </p>
           </div>
         </div>

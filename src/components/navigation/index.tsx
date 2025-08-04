@@ -14,35 +14,31 @@ type Link = {
 
 const links = [
   {
-    label: `Features`,
+    label: `Fitur`,
     href: `/`,
   },
   {
-    label: `Testimonials`,
+    label: `Testimoni`,
     href: `/`,
   },
   {
-    label: `Pricing`,
-    href: `/`,
-  },
-  {
-    label: `Blog`,
+    label: `Berita`,
     href: `/`,
   },
 ];
 
 const secondaryLinks = [
   {
-    label: `Contact sales`,
-    href: `/`,
+    label: `Kontak PUPR`,
+    href: `#contact`,
   },
   {
     label: `Log in`,
-    href: `/`,
+    href: `https://desain-pelaporan-jalan.vercel.app/login`,
   },
   {
-    label: `Get Started`,
-    href: `/`,
+    label: `Daftar`,
+    href: `https://desain-pelaporan-jalan.vercel.app/register`,
   },
 ];
 
@@ -85,34 +81,68 @@ const MenuButton = ({ toggleMenu, showMenu }: IMenuButton) => (
   </button>
 );
 
-const MobileMenu = () => (
-  <div className={tw(`md:hidden`)}>
-    <div className={tw(`px-2 pt-2 pb-3 space-y-1 sm:px-3`)}>
-      {links.map((link: Link) => (
-        <a href={link.href} className={tw(`text-gray-500 block px-3 py-2 text-base font-medium`)} key={link.label}>
-          {link.label}
-        </a>
-      ))}
-    </div>
-    <div className={tw(`pt-4 pb-3 border-t border-gray-400`)}>
-      <div className={tw(`px-2 space-y-1`)}>
-        {secondaryLinks.map((link: Link) => (
-          <a
-            key={`mobile-${link.label}`}
-            href={link.href}
-            className={tw(`block px-3 py-2 text-base font-medium text-gray-500`)}
-          >
+const MobileMenu = () => {
+  const handleContactClick = () => {
+    const contactInput = document.getElementById('contact-input');
+    if (contactInput) {
+      contactInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      setTimeout(() => {
+        contactInput.focus();
+      }, 500);
+    }
+  };
+
+  return (
+    <div className={tw(`md:hidden`)}>
+      <div className={tw(`px-2 pt-2 pb-3 space-y-1 sm:px-3`)}>
+        {links.map((link: Link) => (
+          <a href={link.href} className={tw(`text-gray-500 block px-3 py-2 text-base font-medium`)} key={link.label}>
             {link.label}
           </a>
         ))}
       </div>
+      <div className={tw(`pt-4 pb-3 border-t border-gray-400`)}>
+        <div className={tw(`px-2 space-y-1`)}>
+          {secondaryLinks.map((link: Link) => (
+            link.label === 'Kontak PUPR' ? (
+              <button
+                key={`mobile-${link.label}`}
+                onClick={handleContactClick}
+                className={tw(`block px-3 py-2 text-base font-medium text-gray-500 w-full text-left`)}
+              >
+                {link.label}
+              </button>
+            ) : (
+              <a
+                key={`mobile-${link.label}`}
+                href={link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={tw(`block px-3 py-2 text-base font-medium text-gray-500`)}
+              >
+                {link.label}
+              </a>
+            )
+          ))}
+        </div>
+      </div>
     </div>
-  </div>
-);
+  );
+};
 
 const Navigation = () => {
   const [showMenu, setShowMenu] = useState(false);
   const toggleMenu = () => setShowMenu(!showMenu);
+
+  const scrollToContact = () => {
+    const contactInput = document.getElementById('contact-input');
+    if (contactInput) {
+      contactInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      setTimeout(() => {
+        contactInput.focus();
+      }, 500);
+    }
+  };
 
   return (
     <nav className={tw(`bg-white`)}>
@@ -120,7 +150,7 @@ const Navigation = () => {
         <div className={tw(`flex items-center justify-between h-24`)}>
           <div className={tw(`flex items-center`)}>
             <div className={tw(`flex-shrink-0`)}>
-              <img className={tw(`h-12 w-12`)} src="logo.svg" alt="logo" width={48} height={48} />
+              <img className={tw(`h-16 w-16`)} src="/logoPelajar.png" alt="logo" width={64} height={64} />
             </div>
             <div className={tw(`hidden md:block`)}>
               <div className={tw(`ml-10 flex items-baseline space-x-4`)}>
@@ -138,9 +168,13 @@ const Navigation = () => {
           </div>
           <div className={tw(`hidden md:block`)}>
             <div className={tw(`ml-4 flex items-center md:ml-6`)}>
-              <Button modifier="border-0 mr-2">Contact sales</Button>
-              <Button modifier="border-0 mr-2">Log in</Button>
-              <Button primary>Get started</Button>
+              <Button modifier="border-0 mr-2" onClick={scrollToContact}>Kontak PUPR</Button>
+              <a href="https://desain-pelaporan-jalan.vercel.app/login" target="_blank" rel="noopener noreferrer">
+                <Button modifier="border-0 mr-2">Log in</Button>
+              </a>
+              <a href="https://desain-pelaporan-jalan.vercel.app/register" target="_blank" rel="noopener noreferrer">
+                <Button primary>Daftar</Button>
+              </a>
             </div>
           </div>
           <div className={tw(`-mr-2 flex md:hidden`)}>

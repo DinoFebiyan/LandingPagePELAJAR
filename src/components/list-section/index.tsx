@@ -3,22 +3,20 @@ import FeatureSvg from '@/constants/svg/features.svg';
 
 const listItems = [
   {
-    title: `Designers`,
-    description: `Officia et fugiat mollit qui. Dolor elit aliqua voluptate ipsum
-    excepteur cillum consequat consectetur duis magna qui eu consequat occaecat.
-    Deserunt nisi sit.`,
+    title: `Foto Kerusakan Jalan`,
+    description: `Ambil gambar jalan yang rusak menggunakan kamera handphone Anda. Pastikan gambar jelas agar sistem dapat mendeteksi jenis kerusakan secara akurat.`,
   },
   {
-    title: `Developers`,
-    description: `Pariatur consectetur laboris exercitation duis laboris.
-    Commodo duis fugiat magna fugiat et ut anim elit. Tempor aute ex qui
-    tempor tempor.`,
+    title: `Kirim Laporan Langsung dari Handphone`,
+    description: `Unggah foto beserta keterangan lokasi dan jenis kerusakan melalui aplikasi PELAJAR. Proses pelaporan dilakukan cepat dan praktis tanpa harus datang langsung ke kantor dinas.`,
   },
   {
-    title: `Product owners`,
-    description: `Ullamco consectetur ipsum eiusmod nisi adipisicing sint anim
-    dolore aute excepteur. Voluptate ea ullamco sunt eu elit qui aliquip.
-    Adipisicing.`,
+    title: `Tunggu Notifikasi Perbaikan`,
+    description: `Setelah laporan diproses, Anda akan mendapatkan notifikasi jika laporan diterima, sedang diproses, atau telah dijadwalkan untuk perbaikan oleh pihak terkait.`,
+  },
+  {
+    title: `Lihat Status Penanganan`,
+    description: `Pantau perkembangan laporan Anda secara real-time. Anda dapat melihat progres penanganan mulai dari verifikasi hingga tahap perbaikan selesai dilakukan.`,
   },
 ];
 
@@ -26,9 +24,9 @@ const ListSection = () => (
   <section className={tw(`lg:py-28 pt-28 overflow-hidden`)}>
     <div className={tw(`max-w-7xl mx-auto p-4 sm:p-6 lg:p-8 bg-white`)}>
       <div className={tw(`mb-16 text-center`)}>
-        <h2 className={tw(`text-base text-indigo-600 font-semibold tracking-wide uppercase`)}>Grow your revenue</h2>
+        <h2 className={tw(`text-base text-indigo-600 font-semibold tracking-wide uppercase`)}>Laporkan Kerusakan dengan Cepat dan Akurat</h2>
         <p className={tw(`mt-2 pb-4 text-5xl lg:text-7xl font-bold tracking-tight text-gray-900`)}>
-          Transform your business
+          Langkah Mudah Melakukan Pelaporan
         </p>
       </div>
       <div className={tw(`flex flex-wrap -mx-8 items-center`)}>
